@@ -51,7 +51,8 @@ The pretraining code and raw files are provided in the `Code/` directory. Runnin
 
 ```bash
 cd Code
-python <preprocess_script>.py
+python Dataset\DataProcessing\balanceData.py
+python Dataset\SafetyDegree_Collision\LoraTrain\trainDataGenerate.py
 ```
 
 > **Note:** Replace `<preprocess_script>.py` with the actual preprocessing entry point script located in the `Code/` directory.
