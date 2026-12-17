@@ -38,7 +38,6 @@ The repository is organized as follows:
 ```text
 LGVCS-main/
 ├── Code/                  # Source code (preprocessing, fine-tuning, evaluation)
-│   └── requirements.txt   # Python dependencies
 ├── Dataset/               # Generated prompt dataset and related data
 ├── Experimental Results/  # Experimental results and logs
 └── README.md              # Project documentation
