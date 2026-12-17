@@ -21,16 +21,6 @@ The project requires Python 3.8 or higher. Below are the key packages required t
 - **Data Processing**: `numpy==1.22.0`, `pandas==1.1.5`, `scipy==1.4.1`, `scikit-learn==1.2.2`
 - **Hugging Face Ecosystem**: `huggingface_hub`, `datasets==2.14.0`, `safetensors==0.5.0`
 
-### Installation
-
-You can install the dependencies using pip:
-
-```bash
-pip install -r Code/requirements.txt
-```
-
-> **Note:** `Code/requirements.txt` was exported from the original environment and contains some local file paths (e.g., editable installs). If installation fails on those lines, please remove the `@ file://...` entries or reinstall the corresponding packages directly.
-
 ## 2. Directory Structure
 
 The repository is organized as follows:
