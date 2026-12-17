@@ -50,9 +50,9 @@ LGVCS-main/
 The pretraining code and raw files are provided in the `Code/` directory. Running the preprocessing script will directly generate the prompt dataset.
 
 ```bash
-cd Code
-python Dataset\DataProcessing\balanceData.py
-python Dataset\SafetyDegree_Collision\LoraTrain\trainDataGenerate.py
+cd Code\Dataset
+python DataProcessing\balanceData.py
+python SafetyDegree_Collision\LoraTrain\trainDataGenerate.py
 ```
 
 > **Note:** Replace `<preprocess_script>.py` with the actual preprocessing entry point script located in the `Code/` directory.
